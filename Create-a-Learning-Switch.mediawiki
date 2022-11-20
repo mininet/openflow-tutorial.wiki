@@ -527,7 +527,7 @@ Once through with the getting started part, work through [http://docs.projectflo
 
 ==Controller Choice: Trema (Ruby)==
 
-Trema is a Ruby-based OpenFlow controller platform and testing environment.  For more details and tutorials see the [http://trema.github.com/trema/ Trema GitHub page]. 
+Trema is a Ruby-based OpenFlow controller platform and testing environment.  For more details and tutorials see the [https://trema.github.io/trema/ Trema GitHub page]. 
 
 === Install Prerequisites ===
 
