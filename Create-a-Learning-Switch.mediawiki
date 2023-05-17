@@ -18,7 +18,7 @@ We're not going to be using the reference controller anymore, which may still be
  $ sudo killall controller
 
 You should also run <tt>sudo mn -c</tt> and restart Mininet to make sure that everything is "clean" and using the faster kernel switch. From your Mininet console:
- mininet> exit
+ mininet> exi
  $ sudo mn -c
  $ sudo mn --topo single,3 --mac --controller remote --switch ovsk
 
